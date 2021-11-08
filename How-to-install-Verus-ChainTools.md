@@ -7,6 +7,12 @@ We need to install the ChainTools on the webserver so we can remotely run the se
 
 This will make a folder called `~/ChainTools` with a mini server in that acts a go between from the Shop to the wallet.
 
+Then install some dependances to allow chaintools to work with apache2 web server.
+
+`sudo apt --yes -qq install build-essential pkg-config libc6-dev m4 g++-multilib autoconf libtool ncurses-dev unzip git python python-zmq zlib1g-dev wget libcurl4-openssl-dev bsdmainutils automake curl screen unzip`
+
+`sudo apt --yes -qq install php-curl php-gd php-mbstring php-xml php-xmlrpc php-soap php-intl php-zip expect`
+
 `sudo cp -ar ~/ChainTools /var/www/html` Put the ChainTools folder in your website.
 
 `sudo chown -R www-data:www-data /var/www/html/ChainTools`
